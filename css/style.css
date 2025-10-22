@@ -1,0 +1,32 @@
+/* .productShow{
+    background-color: black;
+} */
+
+  .table-wrapper {
+            overflow-x: auto;
+            overflow-y: visible;
+            -webkit-overflow-scrolling: touch;
+            scroll-behavior: smooth;
+            position: relative;
+        }
+
+        /* Custom scrollbar for desktop */
+        .table-wrapper::-webkit-scrollbar {
+            height: 10px;
+        }
+
+        .table-wrapper::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        .table-wrapper::-webkit-scrollbar-thumb {
+            background: #0d6efd;
+            border-radius: 4px;
+        }
+
+        /* .table-wrapper::-webkit-scrollbar-thumb:hover {
+            background: #764ba2;
+        } */
+
+
+ 
